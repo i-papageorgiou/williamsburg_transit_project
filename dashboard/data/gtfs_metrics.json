@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-08",
+  "snapshot_date": "2026-12-15",
   "routes": [
     {
       "route_id": "15",
@@ -7,9 +7,9 @@
       "route_long_name": "Colonial",
       "weekday_trips": 144,
       "weekday_span_minutes": 747.0,
-      "saturday_trips": 144,
-      "sunday_trips": 104,
-      "has_weekend_service": true
+      "saturday_trips": 0,
+      "sunday_trips": 0,
+      "has_weekend_service": false
     },
     {
       "route_id": "8",
@@ -27,9 +27,9 @@
       "route_long_name": "Lee Hall",
       "weekday_trips": 58,
       "weekday_span_minutes": 897.0,
-      "saturday_trips": 30,
-      "sunday_trips": 20,
-      "has_weekend_service": true
+      "saturday_trips": 0,
+      "sunday_trips": 0,
+      "has_weekend_service": false
     },
     {
       "route_id": "2",
@@ -37,9 +37,9 @@
       "route_long_name": "Richmond",
       "weekday_trips": 58,
       "weekday_span_minutes": 897.0,
-      "saturday_trips": 30,
-      "sunday_trips": 20,
-      "has_weekend_service": true
+      "saturday_trips": 0,
+      "sunday_trips": 0,
+      "has_weekend_service": false
     },
     {
       "route_id": "12",
@@ -47,9 +47,9 @@
       "route_long_name": "Ironbound",
       "weekday_trips": 58,
       "weekday_span_minutes": 896.0,
-      "saturday_trips": 58,
-      "sunday_trips": 20,
-      "has_weekend_service": true
+      "saturday_trips": 0,
+      "sunday_trips": 0,
+      "has_weekend_service": false
     },
     {
       "route_id": "4",
@@ -57,9 +57,9 @@
       "route_long_name": "Longhill",
       "weekday_trips": 30,
       "weekday_span_minutes": 897.0,
-      "saturday_trips": 30,
-      "sunday_trips": 20,
-      "has_weekend_service": true
+      "saturday_trips": 0,
+      "sunday_trips": 0,
+      "has_weekend_service": false
     },
     {
       "route_id": "9",
@@ -67,9 +67,9 @@
       "route_long_name": "Toano",
       "weekday_trips": 30,
       "weekday_span_minutes": 899.0,
-      "saturday_trips": 30,
-      "sunday_trips": 20,
-      "has_weekend_service": true
+      "saturday_trips": 0,
+      "sunday_trips": 0,
+      "has_weekend_service": false
     },
     {
       "route_id": "5",
@@ -77,9 +77,9 @@
       "route_long_name": "Monticello",
       "weekday_trips": 30,
       "weekday_span_minutes": 887.0,
-      "saturday_trips": 30,
-      "sunday_trips": 20,
-      "has_weekend_service": true
+      "saturday_trips": 0,
+      "sunday_trips": 0,
+      "has_weekend_service": false
     },
     {
       "route_id": "6",
@@ -87,9 +87,9 @@
       "route_long_name": "Jamestown",
       "weekday_trips": 30,
       "weekday_span_minutes": 896.0,
-      "saturday_trips": 30,
-      "sunday_trips": 20,
-      "has_weekend_service": true
+      "saturday_trips": 0,
+      "sunday_trips": 0,
+      "has_weekend_service": false
     },
     {
       "route_id": "3",
@@ -97,9 +97,9 @@
       "route_long_name": "Merrimac",
       "weekday_trips": 30,
       "weekday_span_minutes": 897.0,
-      "saturday_trips": 30,
-      "sunday_trips": 20,
-      "has_weekend_service": true
+      "saturday_trips": 0,
+      "sunday_trips": 0,
+      "has_weekend_service": false
     },
     {
       "route_id": "7",
@@ -107,9 +107,9 @@
       "route_long_name": "Mooretown",
       "weekday_trips": 30,
       "weekday_span_minutes": 894.0,
-      "saturday_trips": 30,
-      "sunday_trips": 20,
-      "has_weekend_service": true
+      "saturday_trips": 0,
+      "sunday_trips": 0,
+      "has_weekend_service": false
     },
     {
       "route_id": "11",
@@ -117,9 +117,9 @@
       "route_long_name": "Lackey",
       "weekday_trips": 18,
       "weekday_span_minutes": 801.0,
-      "saturday_trips": 18,
+      "saturday_trips": 0,
       "sunday_trips": 0,
-      "has_weekend_service": true
+      "has_weekend_service": false
     },
     {
       "route_id": "12A",
