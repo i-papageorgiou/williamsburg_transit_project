@@ -1,2 +1,2 @@
 checks,service_days,core_share,first_date,last_date,status,late_share,late_ci_low,late_ci_high,late10_share,early_upper,ontime_low,ontime_high,monotone_adjustment
-195579,70,0.526,2026-10-05,2026-12-14,ok,0.187,0.169,0.204,0.043,0.161,0.652,0.813,0.0
+211531,76,0.526,2026-10-05,2026-12-20,ok,0.183,0.168,0.199,0.043,0.163,0.653,0.817,0.0

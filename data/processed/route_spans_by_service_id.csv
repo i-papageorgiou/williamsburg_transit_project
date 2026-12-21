@@ -2,55 +2,64 @@ route_id,service_id,first_departure,last_departure,span_minutes,trip_count,route
 1,CWF-Sa,06:00:00,20:57:00,897.0,30,1,Lee Hall,CWF-Sa
 1,CWF-Su,08:00:00,17:57:00,597.0,20,1,Lee Hall,CWF-Su
 1,CWF-Weekday,06:00:00,20:57:00,897.0,58,1,Lee Hall,Weekday (W&M academic calendar)
+1,Core-Sa,06:00:00,20:57:00,897.0,30,1,Lee Hall,Core-Sa
+1,Core-Su,08:00:00,17:57:00,597.0,20,1,Lee Hall,Core-Su
 1,Core-Weekday,06:00:00,20:57:00,897.0,58,1,Lee Hall,Core-Weekday
-1,Full-Weekday,06:00:00,20:57:00,897.0,58,1,Lee Hall,Weekday (full)
 11,CWF-Sa,06:10:00,19:31:00,801.0,18,11,Lackey,CWF-Sa
 11,CWF-Weekday,06:10:00,19:31:00,801.0,18,11,Lackey,Weekday (W&M academic calendar)
+11,Core-Sa,06:10:00,19:31:00,801.0,18,11,Lackey,Core-Sa
 11,Core-Weekday,06:10:00,19:31:00,801.0,18,11,Lackey,Core-Weekday
-11,Full-Weekday,06:10:00,19:31:00,801.0,18,11,Lackey,Weekday (full)
 12,CWF-Sa,06:00:00,20:56:00,896.0,58,12,Ironbound,CWF-Sa
 12,CWF-Su,08:00:00,17:57:00,597.0,20,12,Ironbound,CWF-Su
 12,CWF-Weekday,06:00:00,20:57:00,897.0,58,12,Ironbound,Weekday (W&M academic calendar)
+12,Core-Sa,06:00:00,20:56:00,896.0,58,12,Ironbound,Core-Sa
+12,Core-Su,08:00:00,17:57:00,597.0,20,12,Ironbound,Core-Su
 12,Core-Weekday,06:00:00,20:57:00,897.0,58,12,Ironbound,Core-Weekday
-12,Full-Weekday,06:00:00,20:56:00,896.0,58,12,Ironbound,Weekday (full)
 15,CWF-Sa,08:57:00,21:24:00,747.0,144,15,Colonial,CWF-Sa
 15,CWF-Su,08:57:00,18:04:00,547.0,104,15,Colonial,CWF-Su
 15,CWF-Weekday,08:57:00,21:24:00,747.0,144,15,Colonial,Weekday (W&M academic calendar)
+15,Core-Sa,08:57:00,21:19:00,742.0,96,15,Colonial,Core-Sa
+15,Core-Su,08:57:00,18:04:00,547.0,70,15,Colonial,Core-Su
 15,Core-Weekday,08:57:00,21:19:00,742.0,96,15,Colonial,Core-Weekday
-15,Full-Weekday,08:57:00,21:24:00,747.0,144,15,Colonial,Weekday (full)
 2,CWF-Sa,06:00:00,20:57:00,897.0,30,2,Richmond,CWF-Sa
 2,CWF-Su,08:00:00,17:57:00,597.0,20,2,Richmond,CWF-Su
 2,CWF-Weekday,06:00:00,20:57:00,897.0,58,2,Richmond,Weekday (W&M academic calendar)
+2,Core-Sa,06:00:00,20:57:00,897.0,30,2,Richmond,Core-Sa
+2,Core-Su,08:00:00,17:57:00,597.0,20,2,Richmond,Core-Su
 2,Core-Weekday,06:00:00,20:57:00,897.0,58,2,Richmond,Core-Weekday
-2,Full-Weekday,06:00:00,20:57:00,897.0,58,2,Richmond,Weekday (full)
 3,CWF-Sa,06:00:00,20:57:00,897.0,30,3,Merrimac,CWF-Sa
 3,CWF-Su,08:00:00,17:57:00,597.0,20,3,Merrimac,CWF-Su
 3,CWF-Weekday,06:00:00,20:57:00,897.0,30,3,Merrimac,Weekday (W&M academic calendar)
+3,Core-Sa,06:00:00,20:57:00,897.0,30,3,Merrimac,Core-Sa
+3,Core-Su,08:00:00,17:57:00,597.0,20,3,Merrimac,Core-Su
 3,Core-Weekday,06:00:00,20:57:00,897.0,30,3,Merrimac,Core-Weekday
-3,Full-Weekday,06:00:00,20:57:00,897.0,30,3,Merrimac,Weekday (full)
 4,CWF-Sa,05:55:00,20:52:00,897.0,30,4,Longhill,CWF-Sa
 4,CWF-Su,07:55:00,17:52:00,597.0,20,4,Longhill,CWF-Su
 4,CWF-Weekday,05:55:00,20:52:00,897.0,30,4,Longhill,Weekday (W&M academic calendar)
+4,Core-Sa,05:55:00,20:52:00,897.0,30,4,Longhill,Core-Sa
+4,Core-Su,07:55:00,17:52:00,597.0,20,4,Longhill,Core-Su
 4,Core-Weekday,05:55:00,20:52:00,897.0,30,4,Longhill,Core-Weekday
-4,Full-Weekday,05:55:00,20:52:00,897.0,30,4,Longhill,Weekday (full)
 5,CWF-Sa,06:00:00,20:47:00,887.0,30,5,Monticello,CWF-Sa
 5,CWF-Su,08:00:00,17:47:00,587.0,20,5,Monticello,CWF-Su
 5,CWF-Weekday,06:00:00,20:47:00,887.0,30,5,Monticello,Weekday (W&M academic calendar)
+5,Core-Sa,06:00:00,20:47:00,887.0,30,5,Monticello,Core-Sa
+5,Core-Su,08:00:00,17:47:00,587.0,20,5,Monticello,Core-Su
 5,Core-Weekday,06:00:00,20:47:00,887.0,30,5,Monticello,Core-Weekday
-5,Full-Weekday,06:00:00,20:47:00,887.0,30,5,Monticello,Weekday (full)
 6,CWF-Sa,06:00:00,20:55:00,895.0,30,6,Jamestown,CWF-Sa
 6,CWF-Su,08:00:00,17:55:00,595.0,20,6,Jamestown,CWF-Su
 6,CWF-Weekday,06:00:00,20:56:00,896.0,30,6,Jamestown,Weekday (W&M academic calendar)
+6,Core-Sa,06:00:00,20:55:00,895.0,30,6,Jamestown,Core-Sa
+6,Core-Su,08:00:00,17:55:00,595.0,20,6,Jamestown,Core-Su
 6,Core-Weekday,06:00:00,20:56:00,896.0,30,6,Jamestown,Core-Weekday
-6,Full-Weekday,06:00:00,20:56:00,896.0,30,6,Jamestown,Weekday (full)
 7,CWF-Sa,06:00:00,20:52:00,892.0,30,7,Mooretown,CWF-Sa
 7,CWF-Su,08:00:00,17:52:00,592.0,20,7,Mooretown,CWF-Su
 7,CWF-Weekday,06:00:00,20:54:00,894.0,30,7,Mooretown,Weekday (W&M academic calendar)
+7,Core-Sa,06:00:00,20:52:00,892.0,30,7,Mooretown,Core-Sa
+7,Core-Su,08:00:00,17:52:00,592.0,20,7,Mooretown,Core-Su
 7,Core-Weekday,06:00:00,20:54:00,894.0,30,7,Mooretown,Core-Weekday
-7,Full-Weekday,06:00:00,20:54:00,894.0,30,7,Mooretown,Weekday (full)
-8,Full-Weekday,07:00:00,22:57:00,957.0,64,8,W&M,Weekday (full)
 9,CWF-Sa,05:54:00,20:54:00,900.0,30,9,Toano,CWF-Sa
 9,CWF-Su,07:54:00,17:54:00,600.0,20,9,Toano,CWF-Su
 9,CWF-Weekday,05:54:00,20:54:00,900.0,30,9,Toano,Weekday (W&M academic calendar)
+9,Core-Sa,05:54:00,20:54:00,900.0,30,9,Toano,Core-Sa
+9,Core-Su,07:54:00,17:54:00,600.0,20,9,Toano,Core-Su
 9,Core-Weekday,05:54:00,20:54:00,900.0,30,9,Toano,Core-Weekday
-9,Full-Weekday,05:55:00,20:54:00,899.0,30,9,Toano,Weekday (full)
